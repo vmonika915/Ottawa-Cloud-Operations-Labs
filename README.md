@@ -1,6 +1,9 @@
 # Ottawa-Cloud-Operations-Labs
 # Ottawa  Cloud & IT Operations Labs
-Hands-on side-practice labs in window administration, networking diagnostics, Linux line, and cloud infrastructure-completed alongside my **PC support Specialist diploma** (AOLCC) and **B.Tech in IT**
+Unpaid self-paced Hands-on side-practice labs in window administration, networking diagnostics, Linux line, and cloud infrastructure-completed alongside my **PC Support Specialist Diploma** (AOLCC) and **B.Tech in IT**
+Core & Specialized Curriculum Focus
+Specialized Certification: CompTIA Security+, Linux Fundamentals (Linux+), and Cloud Essentials
+Core Infrastructure & OS: Windows 11 Administration, CompTIA A+, CompTIA Network+, and CompTIA Server+
 ------
 ##Completed Labs
 
